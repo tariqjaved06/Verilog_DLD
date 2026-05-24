@@ -1,0 +1,37 @@
+# ============================================================
+# UCF Constraint File
+# Board  : Xilinx Spartan-3 Starter Kit (XC3S200FT256) - Digilent
+# Project: Top Tally Counter
+# ============================================================
+
+# --- Clock (50 MHz oscillator) ---
+NET "clk"        LOC = "T9"  | IOSTANDARD = LVCMOS33;
+NET "clk"        PERIOD = 20ns HIGH 50%;
+
+# --- Reset (BTN3 - active HIGH) ---
+NET "rst"        LOC = "L14" | IOSTANDARD = LVCMOS33;
+
+# --- Count Button (BTN0) ---
+NET "count_btn"  LOC = "M13" | IOSTANDARD = LVCMOS33;
+
+# ============================================================
+# 7-Segment Display - Segments
+# Digilent Spartan-3 board: {CA, CB, CC, CD, CE, CF, CG, DP}
+# seg7_out[0]=CA(a)  seg7_out[6]=CG(g)   Active LOW
+# ============================================================
+NET "seg7_out[0]" LOC = "E14" | IOSTANDARD = LVCMOS33;  # CA (segment a)
+NET "seg7_out[1]" LOC = "G13" | IOSTANDARD = LVCMOS33;  # CB (segment b)
+NET "seg7_out[2]" LOC = "N15" | IOSTANDARD = LVCMOS33;  # CC (segment c)
+NET "seg7_out[3]" LOC = "P15" | IOSTANDARD = LVCMOS33;  # CD (segment d)
+NET "seg7_out[4]" LOC = "R16" | IOSTANDARD = LVCMOS33;  # CE (segment e)
+NET "seg7_out[5]" LOC = "F13" | IOSTANDARD = LVCMOS33;  # CF (segment f)
+NET "seg7_out[6]" LOC = "N16" | IOSTANDARD = LVCMOS33;  # CG (segment g)
+
+# ============================================================
+# 7-Segment Display - Digit Anodes  Active LOW
+# AN0 = rightmost digit, AN3 = leftmost digit
+# ============================================================
+NET "seg_select[0]" LOC = "D14" | IOSTANDARD = LVCMOS33;  # AN0 (rightmost)
+NET "seg_select[1]" LOC = "G14" | IOSTANDARD = LVCMOS33;  # AN1
+NET "seg_select[2]" LOC = "F14" | IOSTANDARD = LVCMOS33;  # AN2
+NET "seg_select[3]" LOC = "E13" | IOSTANDARD = LVCMOS33;  # AN3 (leftmost)
