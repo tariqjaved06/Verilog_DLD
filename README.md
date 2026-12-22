@@ -1,8 +1,19 @@
-# Verilog DLD 🔌
+<div align="center">
 
-A collection of Verilog HDL modules written and simulated during my Digital Logic Design (EEE241) course at COMSATS University Islamabad. Covers combinational circuits, sequential circuits, finite state machines, and a complete Tally Counter project — all simulated in ModelSim 10.6d.
+# Verilog Digital Logic Design
 
----
+Verilog modules and testbenches from Digital Logic Design coursework.
+
+<sub>Verilog · ModelSim · EEE241</sub>
+
+</div>
+
+## At a glance
+
+| Area | Details |
+| --- | --- |
+| Start with gates and arithmetic | Browse [combinational circuits](Combinational%20Circuits/) for adders, encoders, and display decoders. |
+| Work with state | Explore [sequential circuits](Sequential%20Circuit/), counters, and the [Tally Counter project](Sequential%20Circuit/Tally%20Counter/). |
 
 ## 📂 Repository Structure
 
